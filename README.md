@@ -47,5 +47,7 @@ This project helps in understanding:
 - Beginner-friendly JavaScript practice
 - Portfolio project
 
+- live page link [https://rustom-yadav.github.io/storytelling-app/]
+
 ## License
 This project is licensed under the MIT License.
