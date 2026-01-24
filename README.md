@@ -1,3 +1,5 @@
+# live demo [live page] (https://rustom-yadav.github.io/storytelling-app/)
+# github repo link [repo link] (https://github.com/Rustom-yadav/storytelling-app)
 # 📖 Story Telling App
 
 ## Overview
@@ -46,8 +48,6 @@ This project helps in understanding:
 - Content-based web apps
 - Beginner-friendly JavaScript practice
 - Portfolio project
-
-- live page link [https://rustom-yadav.github.io/storytelling-app/]
 
 ## License
 This project is licensed under the MIT License.
