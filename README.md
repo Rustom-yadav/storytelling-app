@@ -1,5 +1,5 @@
- live demo [live page] (https://rustom-yadav.github.io/storytelling-app/)
- github repo link [repo link] (https://github.com/Rustom-yadav/storytelling-app)
+## live demo [live page](https://rustom-yadav.github.io/storytelling-app/)
+## github repo link [repo link](https://github.com/Rustom-yadav/storytelling-app)
 # 📖 Story Telling App
 
 ## Overview
